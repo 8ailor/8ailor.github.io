@@ -3,10 +3,100 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>8ailor</title>
+    <meta name="description" content="Rodisoft의 공식 홈페이지, 서비스 상태, 고객 지원과 GitHub 조직으로 이동할 수 있어요." />
+    <title>Rodisoft · GitHub Pages</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --font-sans: "Geist Sans", "Geist", "Noto Sans KR", system-ui, sans-serif;
+        --background: #f6f8fb;
+        --surface: #fff;
+        --text: #182437;
+        --muted: #506079;
+        --border: #cdd8e7;
+        --accent: #184680;
+        --accent-surface: #eef5ff;
+        --radius: 0.5rem;
+        --page-width: 34rem;
+        --page-gutter: clamp(1.25rem, 5vw, 3rem);
+        --page-top: clamp(2rem, 11vh, 6rem);
+        --space-xs: 0.35rem;
+        --space-sm: 0.75rem;
+        --space-md: 1rem;
+        --space-lg: 1.75rem;
+        --focus-width: 0.15rem;
+        --title-size: clamp(2.25rem, 8vw, 3.5rem);
+        --line-body: 1.6;
+        --line-title: 1.1;
+      }
+
+      body {
+        margin: 0;
+        background: var(--background);
+        color: var(--text);
+        font-family: var(--font-sans);
+        line-height: var(--line-body);
+      }
+
+      main {
+        max-inline-size: var(--page-width);
+        margin-inline: auto;
+        padding: var(--page-top) var(--page-gutter) var(--page-gutter);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: var(--title-size);
+        line-height: var(--line-title);
+      }
+
+      p {
+        margin-block: var(--space-sm) var(--space-lg);
+        color: var(--muted);
+      }
+
+      ul {
+        display: grid;
+        gap: var(--space-sm);
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      a {
+        display: block;
+        padding: var(--space-sm) var(--space-md);
+        border: thin solid var(--border);
+        border-radius: var(--radius);
+        background: var(--surface);
+        color: var(--accent);
+        font-weight: 600;
+        text-underline-offset: var(--focus-width);
+      }
+
+      a:hover {
+        border-color: var(--accent);
+        background: var(--accent-surface);
+      }
+
+      a:focus-visible {
+        outline: var(--focus-width) solid var(--accent);
+        outline-offset: var(--space-xs);
+      }
+    </style>
   </head>
   <body>
-    <h1>8ailor</h1>
-    <p>dd</p>
+    <main>
+      <h1>Rodisoft</h1>
+      <p>Rodisoft는 소프트웨어 제품을 개발하고 운영해요.</p>
+      <nav aria-label="Rodisoft 링크">
+        <ul>
+          <li><a href="https://8ailors.xyz/">공식 홈페이지</a></li>
+          <li><a href="https://status.8ailors.xyz/">서비스 상태</a></li>
+          <li><a href="https://8ailors.xyz/ko/support/">고객 지원</a></li>
+          <li><a href="https://github.com/8ailor">GitHub 조직</a></li>
+        </ul>
+      </nav>
+    </main>
   </body>
 </html>
